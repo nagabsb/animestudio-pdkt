@@ -59,10 +59,12 @@ jobs:
       - name: Validate scene against the animeStudio schema
         run: pnpm exec toon validate scenes/pdkt.scene.json
 
-      - name: Prepare public audio for Remotion
+      - name: Verify public audio is present
         run: |
-          mkdir -p public/audio
-          cp audio/l1.wav audio/l2.wav audio/l3.wav public/audio/
+          ls -l public/audio/
+          test -s public/audio/l1.wav
+          test -s public/audio/l2.wav
+          test -s public/audio/l3.wav
 
       - name: Render contact sheet (stills)
         run: |

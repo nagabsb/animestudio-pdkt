@@ -2,6 +2,5 @@ node_modules/
 out/
 .cache/
 *.log
-public/
 .config-unused/
 package-lock.json
