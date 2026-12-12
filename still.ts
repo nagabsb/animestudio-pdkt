@@ -6,10 +6,12 @@
  * Run: npx tsx still.ts 1.0 3.0 5.3 ...
  *      npx tsx still.ts sheet        (the beat list below, into out/contact-sheet.png)
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { Resvg } from "@resvg/resvg-js";
 import { evaluateScene, frameToSVG, type LipsyncDoc, type SceneDoc, type ToonDoc } from "@anime-studio/core";
 import { prepareScene } from "@anime-studio/rigid";
+
+mkdirSync("out", { recursive: true });
 
 const scene = JSON.parse(readFileSync("scenes/pdkt.scene.json", "utf8")) as SceneDoc;
 const characters: Record<string, ToonDoc> = {

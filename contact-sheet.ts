@@ -2,8 +2,10 @@
  * Builds out/contact-sheet.png: the beats of the demo in a grid, with time labels.
  * Run: npx tsx contact-sheet.ts
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { Resvg } from "@resvg/resvg-js";
+
+mkdirSync("out", { recursive: true });
 
 const BEATS: [number, string][] = [
   [0.8, "0.8s — chat, no reply"],
