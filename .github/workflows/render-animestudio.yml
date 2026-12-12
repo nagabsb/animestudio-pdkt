@@ -70,7 +70,9 @@ jobs:
           pnpm exec tsx contact-sheet.ts
 
       - name: Render MP4 (animeStudio Remotion adapter)
-        run: pnpm exec remotion render remotion/index.ts Pdkt out/pdkt.mp4
+        # --public-dir is explicit: Remotion's auto-load of remotion.config.ts is unreliable under
+        # pnpm in CI, and without it staticFile("audio/l1.wav") 404s.
+        run: pnpm exec remotion render remotion/index.ts Pdkt out/pdkt.mp4 --public-dir=public
 
       - name: Probe the output
         run: |
