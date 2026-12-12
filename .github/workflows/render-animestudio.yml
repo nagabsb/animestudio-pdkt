@@ -1,0 +1,79 @@
+name: render-animestudio
+
+# SEPARATE workflow for the animeStudio demo. It has no matrix and no project input: it renders
+# exactly one scene (scenes/pdkt.scene.json) and cannot touch the stick-kacang pipeline.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scenes/**"
+      - "characters/**"
+      - "audio/**"
+      - "remotion/**"
+      - "build.ts"
+      - "scene.ts"
+      - "still.ts"
+      - "package.json"
+
+concurrency:
+  group: animestudio-pdkt
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install ffmpeg + fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build documents (characters + scene)
+        run: |
+          npx tsx build.ts
+          npx tsx scene.ts
+
+      - name: Validate scene against the animeStudio schema
+        run: npx toon validate scenes/pdkt.scene.json
+
+      - name: Prepare public audio for Remotion
+        run: |
+          mkdir -p public/audio
+          cp audio/l1.wav audio/l2.wav audio/l3.wav public/audio/
+
+      - name: Render contact sheet (stills)
+        run: |
+          npx tsx still.ts sheet
+          npx tsx contact-sheet.ts
+
+      - name: Render MP4 (animeStudio Remotion adapter)
+        run: npx remotion render remotion/index.ts Pdkt out/pdkt.mp4 --log=verbose
+
+      - name: Probe the output
+        run: |
+          ffprobe -v error -show_entries format=duration,size,bit_rate -show_entries stream=codec_name,width,height,r_frame_rate,pix_fmt,sample_rate,channels -of default=noprint_wrappers=1 out/pdkt.mp4 | tee out/ffprobe.txt
+          test -s out/pdkt.mp4
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pdkt-render
+          path: |
+            out/pdkt.mp4
+            out/ffprobe.txt
+            out/contact-sheet.png
+            out/beat-*.png
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,38 @@
+{
+  "name": "animestudio-pdkt-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "characters": "tsx build.ts",
+    "scene": "tsx scene.ts",
+    "validate": "toon validate scenes/pdkt.scene.json",
+    "stills": "tsx still.ts sheet && tsx contact-sheet.ts",
+    "studio": "remotion studio remotion/index.ts",
+    "render": "remotion render remotion/index.ts Pdkt out/pdkt.mp4"
+  },
+  "dependencies": {
+    "@anime-studio/cli": "0.6.2",
+    "@anime-studio/core": "0.6.2",
+    "@anime-studio/kit": "0.6.2",
+    "@anime-studio/lipsync": "0.6.2",
+    "@anime-studio/react": "0.6.2",
+    "@anime-studio/remotion": "0.6.2",
+    "@anime-studio/rigid": "0.6.2",
+    "@remotion/cli": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@resvg/resvg-js": "2.7.0-alpha.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.3.3",
+    "typescript": "^5.7.2"
+  }
+}

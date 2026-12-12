@@ -1,0 +1,144 @@
+{
+  "mouthCues": [
+    {
+      "start": 0,
+      "end": 0.04,
+      "value": "X"
+    },
+    {
+      "start": 0.04,
+      "end": 0.122,
+      "value": "B"
+    },
+    {
+      "start": 0.122,
+      "end": 0.216,
+      "value": "D"
+    },
+    {
+      "start": 0.216,
+      "end": 0.298,
+      "value": "F"
+    },
+    {
+      "start": 0.298,
+      "end": 0.339,
+      "value": "B"
+    },
+    {
+      "start": 0.339,
+      "end": 0.422,
+      "value": "D"
+    },
+    {
+      "start": 0.422,
+      "end": 0.475,
+      "value": "B"
+    },
+    {
+      "start": 0.475,
+      "end": 0.557,
+      "value": "D"
+    },
+    {
+      "start": 0.557,
+      "end": 0.598,
+      "value": "B"
+    },
+    {
+      "start": 0.598,
+      "end": 0.68,
+      "value": "F"
+    },
+    {
+      "start": 0.68,
+      "end": 1.12,
+      "value": "X"
+    },
+    {
+      "start": 1.12,
+      "end": 1.179,
+      "value": "A"
+    },
+    {
+      "start": 1.179,
+      "end": 1.277,
+      "value": "F"
+    },
+    {
+      "start": 1.277,
+      "end": 1.331,
+      "value": "H"
+    },
+    {
+      "start": 1.331,
+      "end": 1.428,
+      "value": "D"
+    },
+    {
+      "start": 1.428,
+      "end": 1.59,
+      "value": "B"
+    },
+    {
+      "start": 1.59,
+      "end": 1.688,
+      "value": "F"
+    },
+    {
+      "start": 1.688,
+      "end": 1.742,
+      "value": "H"
+    },
+    {
+      "start": 1.742,
+      "end": 1.84,
+      "value": "F"
+    },
+    {
+      "start": 1.84,
+      "end": 1.938,
+      "value": "D"
+    },
+    {
+      "start": 1.938,
+      "end": 2.05,
+      "value": "B"
+    },
+    {
+      "start": 2.05,
+      "end": 2.148,
+      "value": "C"
+    },
+    {
+      "start": 2.148,
+      "end": 2.197,
+      "value": "B"
+    },
+    {
+      "start": 2.197,
+      "end": 2.295,
+      "value": "D"
+    },
+    {
+      "start": 2.295,
+      "end": 2.344,
+      "value": "B"
+    },
+    {
+      "start": 2.344,
+      "end": 2.442,
+      "value": "D"
+    },
+    {
+      "start": 2.442,
+      "end": 2.54,
+      "value": "B"
+    },
+    {
+      "start": 2.54,
+      "end": 2.657,
+      "value": "X"
+    }
+  ]
+}
