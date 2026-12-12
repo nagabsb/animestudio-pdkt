@@ -1,0 +1,179 @@
+{
+  "mouthCues": [
+    {
+      "start": 0,
+      "end": 0.04,
+      "value": "X"
+    },
+    {
+      "start": 0.04,
+      "end": 0.079,
+      "value": "B"
+    },
+    {
+      "start": 0.079,
+      "end": 0.158,
+      "value": "D"
+    },
+    {
+      "start": 0.158,
+      "end": 0.201,
+      "value": "H"
+    },
+    {
+      "start": 0.201,
+      "end": 0.279,
+      "value": "D"
+    },
+    {
+      "start": 0.279,
+      "end": 0.369,
+      "value": "F"
+    },
+    {
+      "start": 0.369,
+      "end": 0.487,
+      "value": "B"
+    },
+    {
+      "start": 0.487,
+      "end": 0.577,
+      "value": "D"
+    },
+    {
+      "start": 0.577,
+      "end": 0.616,
+      "value": "B"
+    },
+    {
+      "start": 0.616,
+      "end": 0.695,
+      "value": "C"
+    },
+    {
+      "start": 0.695,
+      "end": 0.734,
+      "value": "B"
+    },
+    {
+      "start": 0.734,
+      "end": 0.812,
+      "value": "D"
+    },
+    {
+      "start": 0.812,
+      "end": 0.871,
+      "value": "A"
+    },
+    {
+      "start": 0.871,
+      "end": 0.91,
+      "value": "B"
+    },
+    {
+      "start": 0.91,
+      "end": 0.989,
+      "value": "D"
+    },
+    {
+      "start": 0.989,
+      "end": 1.044,
+      "value": "F"
+    },
+    {
+      "start": 1.044,
+      "end": 1.122,
+      "value": "D"
+    },
+    {
+      "start": 1.122,
+      "end": 1.181,
+      "value": "A"
+    },
+    {
+      "start": 1.181,
+      "end": 1.22,
+      "value": "B"
+    },
+    {
+      "start": 1.22,
+      "end": 1.299,
+      "value": "D"
+    },
+    {
+      "start": 1.299,
+      "end": 1.338,
+      "value": "B"
+    },
+    {
+      "start": 1.338,
+      "end": 1.428,
+      "value": "F"
+    },
+    {
+      "start": 1.428,
+      "end": 1.467,
+      "value": "B"
+    },
+    {
+      "start": 1.467,
+      "end": 1.546,
+      "value": "D"
+    },
+    {
+      "start": 1.546,
+      "end": 1.585,
+      "value": "B"
+    },
+    {
+      "start": 1.585,
+      "end": 1.663,
+      "value": "D"
+    },
+    {
+      "start": 1.663,
+      "end": 2.14,
+      "value": "X"
+    },
+    {
+      "start": 2.14,
+      "end": 2.217,
+      "value": "B"
+    },
+    {
+      "start": 2.217,
+      "end": 2.303,
+      "value": "F"
+    },
+    {
+      "start": 2.303,
+      "end": 2.354,
+      "value": "D"
+    },
+    {
+      "start": 2.354,
+      "end": 2.39,
+      "value": "F"
+    },
+    {
+      "start": 2.39,
+      "end": 2.525,
+      "value": "D"
+    },
+    {
+      "start": 2.525,
+      "end": 2.628,
+      "value": "B"
+    },
+    {
+      "start": 2.628,
+      "end": 2.679,
+      "value": "D"
+    },
+    {
+      "start": 2.679,
+      "end": 2.96,
+      "value": "X"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "mouthCues": [
+    {
+      "start": 0,
+      "end": 0.04,
+      "value": "X"
+    },
+    {
+      "start": 0.04,
+      "end": 0.074,
+      "value": "B"
+    },
+    {
+      "start": 0.074,
+      "end": 0.141,
+      "value": "D"
+    },
+    {
+      "start": 0.141,
+      "end": 0.181,
+      "value": "A"
+    },
+    {
+      "start": 0.181,
+      "end": 0.36,
+      "value": "B"
+    },
+    {
+      "start": 0.36,
+      "end": 0.427,
+      "value": "D"
+    },
+    {
+      "start": 0.427,
+      "end": 0.518,
+      "value": "A"
+    },
+    {
+      "start": 0.518,
+      "end": 0.585,
+      "value": "D"
+    },
+    {
+      "start": 0.585,
+      "end": 0.662,
+      "value": "F"
+    },
+    {
+      "start": 0.662,
+      "end": 0.73,
+      "value": "B"
+    },
+    {
+      "start": 0.73,
+      "end": 0.797,
+      "value": "D"
+    },
+    {
+      "start": 0.797,
+      "end": 0.831,
+      "value": "B"
+    },
+    {
+      "start": 0.831,
+      "end": 0.898,
+      "value": "D"
+    },
+    {
+      "start": 0.898,
+      "end": 0.975,
+      "value": "B"
+    },
+    {
+      "start": 0.975,
+      "end": 1.042,
+      "value": "C"
+    },
+    {
+      "start": 1.042,
+      "end": 1.076,
+      "value": "B"
+    },
+    {
+      "start": 1.076,
+      "end": 1.143,
+      "value": "C"
+    },
+    {
+      "start": 1.143,
+      "end": 1.184,
+      "value": "A"
+    },
+    {
+      "start": 1.184,
+      "end": 1.251,
+      "value": "F"
+    },
+    {
+      "start": 1.251,
+      "end": 1.396,
+      "value": "X"
+    },
+    {
+      "start": 1.396,
+      "end": 1.433,
+      "value": "H"
+    },
+    {
+      "start": 1.433,
+      "end": 1.5,
+      "value": "E"
+    },
+    {
+      "start": 1.5,
+      "end": 1.78,
+      "value": "X"
+    },
+    {
+      "start": 1.78,
+      "end": 1.817,
+      "value": "A"
+    },
+    {
+      "start": 1.817,
+      "end": 2.003,
+      "value": "B"
+    },
+    {
+      "start": 2.003,
+      "end": 2.588,
+      "value": "X"
+    },
+    {
+      "start": 2.588,
+      "end": 2.729,
+      "value": "D"
+    },
+    {
+      "start": 2.729,
+      "end": 2.793,
+      "value": "F"
+    },
+    {
+      "start": 2.793,
+      "end": 2.876,
+      "value": "B"
+    },
+    {
+      "start": 2.876,
+      "end": 2.972,
+      "value": "D"
+    },
+    {
+      "start": 2.972,
+      "end": 3.139,
+      "value": "C"
+    },
+    {
+      "start": 3.139,
+      "end": 3.194,
+      "value": "D"
+    },
+    {
+      "start": 3.194,
+      "end": 3.346,
+      "value": "B"
+    },
+    {
+      "start": 3.346,
+      "end": 3.429,
+      "value": "D"
+    },
+    {
+      "start": 3.429,
+      "end": 4.04,
+      "value": "X"
+    },
+    {
+      "start": 4.04,
+      "end": 4.136,
+      "value": "B"
+    },
+    {
+      "start": 4.136,
+      "end": 4.241,
+      "value": "D"
+    },
+    {
+      "start": 4.241,
+      "end": 4.337,
+      "value": "F"
+    },
+    {
+      "start": 4.337,
+      "end": 4.41,
+      "value": "D"
+    },
+    {
+      "start": 4.41,
+      "end": 4.448,
+      "value": "A"
+    },
+    {
+      "start": 4.448,
+      "end": 4.608,
+      "value": "D"
+    },
+    {
+      "start": 4.608,
+      "end": 4.652,
+      "value": "H"
+    },
+    {
+      "start": 4.652,
+      "end": 4.691,
+      "value": "A"
+    },
+    {
+      "start": 4.691,
+      "end": 4.754,
+      "value": "F"
+    },
+    {
+      "start": 4.754,
+      "end": 4.789,
+      "value": "H"
+    },
+    {
+      "start": 4.789,
+      "end": 4.853,
+      "value": "D"
+    },
+    {
+      "start": 4.853,
+      "end": 4.958,
+      "value": "B"
+    },
+    {
+      "start": 4.958,
+      "end": 5.022,
+      "value": "F"
+    },
+    {
+      "start": 5.022,
+      "end": 5.057,
+      "value": "H"
+    },
+    {
+      "start": 5.057,
+      "end": 5.121,
+      "value": "F"
+    },
+    {
+      "start": 5.121,
+      "end": 5.217,
+      "value": "D"
+    },
+    {
+      "start": 5.217,
+      "end": 5.54,
+      "value": "X"
+    }
+  ]
+}

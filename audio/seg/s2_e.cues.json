@@ -1,0 +1,44 @@
+{
+  "mouthCues": [
+    {
+      "start": 0,
+      "end": 0.07,
+      "value": "X"
+    },
+    {
+      "start": 0.07,
+      "end": 0.129,
+      "value": "D"
+    },
+    {
+      "start": 0.129,
+      "end": 0.26,
+      "value": "B"
+    },
+    {
+      "start": 0.26,
+      "end": 0.328,
+      "value": "E"
+    },
+    {
+      "start": 0.328,
+      "end": 0.417,
+      "value": "B"
+    },
+    {
+      "start": 0.417,
+      "end": 0.477,
+      "value": "C"
+    },
+    {
+      "start": 0.477,
+      "end": 0.512,
+      "value": "A"
+    },
+    {
+      "start": 0.512,
+      "end": 0.836,
+      "value": "X"
+    }
+  ]
+}

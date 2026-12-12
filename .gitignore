@@ -5,3 +5,9 @@ out/
 public/
 .config-unused/
 package-lock.json
+
+# Generated documents — characters.ts / scenes.ts rebuild them byte for byte, so committing
+# 17 MB of rig JSON per cast change buys nothing: the build is deterministic.
+characters/*.toon.json
+scenes/*.scene.json
+scenes/*.sequence.json

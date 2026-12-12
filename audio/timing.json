@@ -1,0 +1,481 @@
+{
+  "engine": "arbotTS omar-int8 (draft VO)",
+  "speed": 1.27,
+  "maxWords": 6,
+  "sentenceGap": 0.22,
+  "lineGap": 0.34,
+  "total": 62.966,
+  "scenes": [
+    {
+      "scene": "s1",
+      "fungsi": "HOOK",
+      "sentences": [
+        {
+          "id": "s1_a",
+          "text": "Dia nggak pernah chat duluan.",
+          "wav": "audio/seg/s1_a.wav",
+          "duration": 1.3,
+          "subs": [
+            {
+              "text": "Dia nggak pernah chat duluan.",
+              "at": 0.0,
+              "dur": 1.3
+            }
+          ],
+          "at": 0.0
+        },
+        {
+          "id": "s1_b",
+          "text": "Itu bukan tanda dia nggak minat.",
+          "wav": "audio/seg/s1_b.wav",
+          "duration": 1.765,
+          "subs": [
+            {
+              "text": "Itu bukan tanda dia nggak minat.",
+              "at": 0.0,
+              "dur": 1.765
+            }
+          ],
+          "at": 1.52
+        },
+        {
+          "id": "s1_c",
+          "text": "Tapi lo udah baca begitu, kan?",
+          "wav": "audio/seg/s1_c.wav",
+          "duration": 2.009,
+          "subs": [
+            {
+              "text": "Tapi lo udah baca begitu, kan?",
+              "at": 0.0,
+              "dur": 2.009
+            }
+          ],
+          "at": 3.505
+        },
+        {
+          "id": "s1_d",
+          "text": "Terus lo berhenti mulai.",
+          "wav": "audio/seg/s1_d.wav",
+          "duration": 1.37,
+          "subs": [
+            {
+              "text": "Terus lo berhenti mulai.",
+              "at": 0.0,
+              "dur": 1.37
+            }
+          ],
+          "at": 5.734
+        }
+      ],
+      "span": 7.444
+    },
+    {
+      "scene": "s2",
+      "fungsi": "GEJALA",
+      "sentences": [
+        {
+          "id": "s2_a",
+          "text": "Lo yang selalu ngetik duluan.",
+          "wav": "audio/seg/s2_a.wav",
+          "duration": 1.498,
+          "subs": [
+            {
+              "text": "Lo yang selalu ngetik duluan.",
+              "at": 0.0,
+              "dur": 1.498
+            }
+          ],
+          "at": 0.0
+        },
+        {
+          "id": "s2_b",
+          "text": "Lo nanya, udah makan?",
+          "wav": "audio/seg/s2_b.wav",
+          "duration": 1.509,
+          "subs": [
+            {
+              "text": "Lo nanya, udah makan?",
+              "at": 0.0,
+              "dur": 1.509
+            }
+          ],
+          "at": 1.718
+        },
+        {
+          "id": "s2_c",
+          "text": "Lo cari bahan obrolan tiap malam.",
+          "wav": "audio/seg/s2_c.wav",
+          "duration": 1.927,
+          "subs": [
+            {
+              "text": "Lo cari bahan obrolan tiap malam.",
+              "at": 0.0,
+              "dur": 1.927
+            }
+          ],
+          "at": 3.447
+        },
+        {
+          "id": "s2_d",
+          "text": "Tapi tiap mau ngajak ketemu, lo mikir: kalau dia beneran minat, dia juga bakal mulai duluan.",
+          "wav": "audio/seg/s2_d.wav",
+          "duration": 5.538,
+          "subs": [
+            {
+              "text": "Tapi tiap mau ngajak ketemu, lo mikir:",
+              "at": 0.0,
+              "dur": 2.338
+            },
+            {
+              "text": "kalau dia beneran minat,",
+              "at": 2.338,
+              "dur": 1.477
+            },
+            {
+              "text": "dia juga bakal mulai duluan.",
+              "at": 3.815,
+              "dur": 1.723
+            }
+          ],
+          "at": 5.594
+        },
+        {
+          "id": "s2_e",
+          "text": "Jadi lo diem.",
+          "wav": "audio/seg/s2_e.wav",
+          "duration": 0.836,
+          "subs": [
+            {
+              "text": "Jadi lo diem.",
+              "at": 0.0,
+              "dur": 0.836
+            }
+          ],
+          "at": 11.352
+        },
+        {
+          "id": "s2_f",
+          "text": "Dan nggak ada yang terjadi.",
+          "wav": "audio/seg/s2_f.wav",
+          "duration": 1.324,
+          "subs": [
+            {
+              "text": "Dan nggak ada yang terjadi.",
+              "at": 0.0,
+              "dur": 1.324
+            }
+          ],
+          "at": 12.408
+        }
+      ],
+      "span": 14.072
+    },
+    {
+      "scene": "s3",
+      "fungsi": "JANJI",
+      "sentences": [
+        {
+          "id": "s3_a",
+          "text": "Masalahnya bukan lo kurang berani.",
+          "wav": "audio/seg/s3_a.wav",
+          "duration": 1.73,
+          "subs": [
+            {
+              "text": "Masalahnya bukan lo kurang berani.",
+              "at": 0.0,
+              "dur": 1.73
+            }
+          ],
+          "at": 0.0
+        },
+        {
+          "id": "s3_b",
+          "text": "Lo cuma butuh satu pesan buat tahu dia nunggu atau nggak.",
+          "wav": "audio/seg/s3_b.wav",
+          "duration": 3.146,
+          "subs": [
+            {
+              "text": "Lo cuma butuh satu pesan buat",
+              "at": 0.0,
+              "dur": 1.629
+            },
+            {
+              "text": "tahu dia nunggu atau nggak.",
+              "at": 1.629,
+              "dur": 1.517
+            }
+          ],
+          "at": 1.95
+        }
+      ],
+      "span": 5.436
+    },
+    {
+      "scene": "s4",
+      "fungsi": "ALAT",
+      "sentences": [
+        {
+          "id": "s4_a",
+          "text": "Kirim gini.",
+          "wav": "audio/seg/s4_a.wav",
+          "duration": 0.697,
+          "subs": [
+            {
+              "text": "Kirim gini.",
+              "at": 0.0,
+              "dur": 0.697
+            }
+          ],
+          "at": 0.0
+        },
+        {
+          "id": "s4_b",
+          "text": "Eh, yang lo cerita soal pindah tim itu, jadi lo ambil nggak?",
+          "wav": "audio/seg/s4_b.wav",
+          "duration": 3.541,
+          "subs": [
+            {
+              "text": "Eh,",
+              "at": 0.0,
+              "dur": 0.183
+            },
+            {
+              "text": "yang lo cerita soal pindah tim itu,",
+              "at": 0.183,
+              "dur": 2.137
+            },
+            {
+              "text": "jadi lo ambil nggak?",
+              "at": 2.32,
+              "dur": 1.221
+            }
+          ],
+          "at": 0.917
+        },
+        {
+          "id": "s4_c",
+          "text": "Satu pertanyaan, nyambung ke cerita dia sendiri.",
+          "wav": "audio/seg/s4_c.wav",
+          "duration": 2.659,
+          "subs": [
+            {
+              "text": "Satu pertanyaan,",
+              "at": 0.0,
+              "dur": 0.905
+            },
+            {
+              "text": "nyambung ke cerita dia sendiri.",
+              "at": 0.905,
+              "dur": 1.754
+            }
+          ],
+          "at": 4.678
+        }
+      ],
+      "span": 7.677
+    },
+    {
+      "scene": "s5",
+      "fungsi": "CARA BACA",
+      "sentences": [
+        {
+          "id": "s5_a",
+          "text": "Perhatiin jawabannya, ada tiga.",
+          "wav": "audio/seg/s5_a.wav",
+          "duration": 2.09,
+          "subs": [
+            {
+              "text": "Perhatiin jawabannya, ada tiga.",
+              "at": 0.0,
+              "dur": 2.09
+            }
+          ],
+          "at": 0.0
+        },
+        {
+          "id": "s5_b",
+          "text": "Dia cerita panjang, dia nunggu diobrolin.",
+          "wav": "audio/seg/s5_b.wav",
+          "duration": 2.531,
+          "subs": [
+            {
+              "text": "Dia cerita panjang,",
+              "at": 0.0,
+              "dur": 1.202
+            },
+            {
+              "text": "dia nunggu diobrolin.",
+              "at": 1.202,
+              "dur": 1.329
+            }
+          ],
+          "at": 2.31
+        },
+        {
+          "id": "s5_c",
+          "text": "Dia jawab iye doang, itu sopan, bukan nunggu.",
+          "wav": "audio/seg/s5_c.wav",
+          "duration": 3.042,
+          "subs": [
+            {
+              "text": "Dia jawab iye doang, itu sopan,",
+              "at": 0.0,
+              "dur": 2.143
+            },
+            {
+              "text": "bukan nunggu.",
+              "at": 2.143,
+              "dur": 0.899
+            }
+          ],
+          "at": 5.061
+        },
+        {
+          "id": "s5_d",
+          "text": "Dia balik nanya, lo gimana? Itu obrolan dua arah.",
+          "wav": "audio/seg/s5_d.wav",
+          "duration": 3.191,
+          "subs": [
+            {
+              "text": "Dia balik nanya, lo gimana?",
+              "at": 0.0,
+              "dur": 1.795
+            },
+            {
+              "text": "Itu obrolan dua arah.",
+              "at": 1.795,
+              "dur": 1.396
+            }
+          ],
+          "at": 8.323
+        }
+      ],
+      "span": 11.854
+    },
+    {
+      "scene": "s6",
+      "fungsi": "LARANGAN",
+      "sentences": [
+        {
+          "id": "s6_a",
+          "text": "Dan jangan kirim pesan itu tiap hari.",
+          "wav": "audio/seg/s6_a.wav",
+          "duration": 1.939,
+          "subs": [
+            {
+              "text": "Dan jangan kirim pesan itu tiap hari.",
+              "at": 0.0,
+              "dur": 1.939
+            }
+          ],
+          "at": 0.0
+        },
+        {
+          "id": "s6_b",
+          "text": "Kalau dia tetap jawab satu kata, itu jawabannya.",
+          "wav": "audio/seg/s6_b.wav",
+          "duration": 2.949,
+          "subs": [
+            {
+              "text": "Kalau dia tetap jawab satu kata,",
+              "at": 0.0,
+              "dur": 2.008
+            },
+            {
+              "text": "itu jawabannya.",
+              "at": 2.008,
+              "dur": 0.941
+            }
+          ],
+          "at": 2.159
+        }
+      ],
+      "span": 5.448
+    },
+    {
+      "scene": "s7",
+      "fungsi": "INSIGHT",
+      "sentences": [
+        {
+          "id": "s7_a",
+          "text": "Yang nggak minat, bales pendek walau lagi senggang.",
+          "wav": "audio/seg/s7_a.wav",
+          "duration": 3.077,
+          "subs": [
+            {
+              "text": "Yang nggak minat,",
+              "at": 0.0,
+              "dur": 1.046
+            },
+            {
+              "text": "bales pendek walau lagi senggang.",
+              "at": 1.046,
+              "dur": 2.031
+            }
+          ],
+          "at": 0.0
+        },
+        {
+          "id": "s7_b",
+          "text": "Yang minat, nyambung walau lagi sibuk.",
+          "wav": "audio/seg/s7_b.wav",
+          "duration": 1.974,
+          "subs": [
+            {
+              "text": "Yang minat,",
+              "at": 0.0,
+              "dur": 0.587
+            },
+            {
+              "text": "nyambung walau lagi sibuk.",
+              "at": 0.587,
+              "dur": 1.387
+            }
+          ],
+          "at": 3.297
+        }
+      ],
+      "span": 5.611
+    },
+    {
+      "scene": "s8",
+      "fungsi": "CTA",
+      "sentences": [
+        {
+          "id": "s8_a",
+          "text": "Follow akun ini kalau lo pengen berhenti nebak-nebak tanda",
+          "wav": "audio/seg/s8_a.wav",
+          "duration": 3.088,
+          "subs": [
+            {
+              "text": "Follow akun ini kalau lo",
+              "at": 0.0,
+              "dur": 1.3
+            },
+            {
+              "text": "pengen berhenti nebak-nebak tanda",
+              "at": 1.3,
+              "dur": 1.788
+            }
+          ],
+          "at": 0.0
+        },
+        {
+          "id": "s8_b",
+          "text": "dan mulai tahu kapan harus lanjut.",
+          "wav": "audio/seg/s8_b.wav",
+          "duration": 1.776,
+          "subs": [
+            {
+              "text": "dan mulai tahu kapan harus lanjut.",
+              "at": 0.0,
+              "dur": 1.776
+            }
+          ],
+          "at": 3.308
+        }
+      ],
+      "span": 5.424
+    }
+  ]
+}

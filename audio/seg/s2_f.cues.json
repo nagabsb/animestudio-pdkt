@@ -1,0 +1,74 @@
+{
+  "mouthCues": [
+    {
+      "start": 0,
+      "end": 0.069,
+      "value": "X"
+    },
+    {
+      "start": 0.069,
+      "end": 0.127,
+      "value": "D"
+    },
+    {
+      "start": 0.127,
+      "end": 0.252,
+      "value": "B"
+    },
+    {
+      "start": 0.252,
+      "end": 0.31,
+      "value": "D"
+    },
+    {
+      "start": 0.31,
+      "end": 0.348,
+      "value": "B"
+    },
+    {
+      "start": 0.348,
+      "end": 0.502,
+      "value": "D"
+    },
+    {
+      "start": 0.502,
+      "end": 0.561,
+      "value": "B"
+    },
+    {
+      "start": 0.561,
+      "end": 0.619,
+      "value": "D"
+    },
+    {
+      "start": 0.619,
+      "end": 0.715,
+      "value": "B"
+    },
+    {
+      "start": 0.715,
+      "end": 0.773,
+      "value": "C"
+    },
+    {
+      "start": 0.773,
+      "end": 0.831,
+      "value": "B"
+    },
+    {
+      "start": 0.831,
+      "end": 0.889,
+      "value": "D"
+    },
+    {
+      "start": 0.889,
+      "end": 0.976,
+      "value": "B"
+    },
+    {
+      "start": 0.976,
+      "end": 1.324,
+      "value": "X"
+    }
+  ]
+}

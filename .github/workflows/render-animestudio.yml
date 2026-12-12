@@ -1,7 +1,8 @@
 name: render-animestudio
 
-# SEPARATE workflow for the animeStudio demo. It has no matrix and no project input: it renders
-# exactly one scene (scenes/pdkt.scene.json) and cannot touch the stick-kacang pipeline.
+# SEPARATE workflow for the animeStudio PDKT production. No matrix, no project input: it builds
+# and renders exactly this film (scenes/film.sequence.json) and cannot touch any stick-kacang
+# pipeline. Rendering happens here, never on the production host.
 
 on:
   workflow_dispatch:
@@ -11,10 +12,12 @@ on:
       - "scenes/**"
       - "characters/**"
       - "audio/**"
-      - "remotion/**"
-      - "build.ts"
-      - "scene.ts"
-      - "still.ts"
+      - "characters.ts"
+      - "scenes.ts"
+      - "sets.ts"
+      - "stills.ts"
+      - "render.ts"
+      - "cues.ts"
       - "package.json"
       - "pnpm-lock.yaml"
 
@@ -25,7 +28,7 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -38,55 +41,44 @@ jobs:
           node-version: "24.14.0"
           cache: pnpm
 
-      - name: Install ffmpeg, fonts and Chromium libraries
+      - name: Install ffmpeg and fonts
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation \
-            libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 \
-            libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 \
-            libcairo2 libasound2t64
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation
 
-      # npm (any version: 10.x on Node 22, 11.x on Node 24) dies here with "Exit handler never
-      # called!" on this dependency tree; pnpm installs the same tree cleanly.
+      # npm (10.x on Node 22, 11.x on Node 24) dies here with "Exit handler never called!" on this
+      # dependency tree; pnpm installs the same tree cleanly.
       - name: Install dependencies
         run: pnpm install --no-frozen-lockfile
 
-      - name: Build documents (characters + scene)
+      - name: Build documents (cast + 8 scenes + sequence)
         run: |
-          pnpm exec tsx build.ts
-          pnpm exec tsx scene.ts
+          pnpm exec tsx characters.ts
+          pnpm exec tsx scenes.ts
 
-      - name: Validate scene against the animeStudio schema
-        run: pnpm exec toon validate scenes/pdkt.scene.json
+      - name: Validate every scene against the animeStudio schema
+        run: pnpm exec toon validate scenes/s1.scene.json scenes/s2.scene.json scenes/s3.scene.json scenes/s4.scene.json scenes/s5.scene.json scenes/s6.scene.json scenes/s7.scene.json scenes/s8.scene.json scenes/film.sequence.json
 
-      - name: Prepare public audio for Remotion
-        run: |
-          mkdir -p public/audio
-          cp audio/l1.wav audio/l2.wav audio/l3.wav public/audio/
+      - name: Render the contact sheet (stills at every beat)
+        run: pnpm exec tsx stills.ts
 
-      - name: Render contact sheet (stills)
-        run: |
-          pnpm exec tsx still.ts sheet
-          pnpm exec tsx contact-sheet.ts
-
-      - name: Render MP4 (animeStudio Remotion adapter)
-        run: pnpm exec remotion render remotion/index.ts Pdkt out/pdkt.mp4
+      - name: Render the MP4 (engine -> resvg -> ffmpeg, no browser)
+        run: pnpm exec tsx render.ts --out out/dia-nggak-chat-duluan.mp4
 
       - name: Probe the output
         run: |
           ffprobe -v error \
             -show_entries format=duration,size,bit_rate \
             -show_entries stream=codec_name,width,height,r_frame_rate,pix_fmt,sample_rate,channels \
-            -of default=noprint_wrappers=1 out/pdkt.mp4 | tee out/ffprobe.txt
-          test -s out/pdkt.mp4
+            -of default=noprint_wrappers=1 out/dia-nggak-chat-duluan.mp4 | tee out/ffprobe.txt
+          test -s out/dia-nggak-chat-duluan.mp4
 
       - uses: actions/upload-artifact@v4
         with:
-          name: pdkt-render
+          name: animestudio-pdkt
           path: |
-            out/pdkt.mp4
+            out/dia-nggak-chat-duluan.mp4
             out/ffprobe.txt
-            out/contact-sheet.png
-            out/beat-*.png
+            out/film-*.png
           if-no-files-found: error
           retention-days: 30
