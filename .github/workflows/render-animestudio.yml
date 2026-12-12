@@ -59,22 +59,14 @@ jobs:
       - name: Validate scene against the animeStudio schema
         run: pnpm exec toon validate scenes/pdkt.scene.json
 
-      - name: Verify public audio is present
-        run: |
-          ls -l public/audio/
-          test -s public/audio/l1.wav
-          test -s public/audio/l2.wav
-          test -s public/audio/l3.wav
-
       - name: Render contact sheet (stills)
         run: |
           pnpm exec tsx still.ts sheet
           pnpm exec tsx contact-sheet.ts
 
       - name: Render MP4 (animeStudio Remotion adapter)
-        # --public-dir is explicit: Remotion's auto-load of remotion.config.ts is unreliable under
-        # pnpm in CI, and without it staticFile("audio/l1.wav") 404s.
-        run: pnpm exec remotion render remotion/index.ts Pdkt out/pdkt.mp4 --public-dir=public
+        # Audio is inlined as data URLs (audio/audio.ts), so no static file server is needed.
+        run: pnpm exec remotion render remotion/index.ts Pdkt out/pdkt.mp4
 
       - name: Probe the output
         run: |
