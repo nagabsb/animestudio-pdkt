@@ -16,6 +16,7 @@ on:
       - "scene.ts"
       - "still.ts"
       - "package.json"
+      - "pnpm-lock.yaml"
 
 concurrency:
   group: animestudio-pdkt
@@ -28,28 +29,35 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.8.0
+
       - uses: actions/setup-node@v4
         with:
           node-version: "24.14.0"
-          cache: npm
+          cache: pnpm
 
-      - name: Install ffmpeg + fonts
+      - name: Install ffmpeg, fonts and Chromium libraries
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation \
+            libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 \
+            libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 \
+            libcairo2 libasound2t64
 
+      # npm (any version: 10.x on Node 22, 11.x on Node 24) dies here with "Exit handler never
+      # called!" on this dependency tree; pnpm installs the same tree cleanly.
       - name: Install dependencies
-        # `npm ci` fails on this lockfile in Actions ("Exit handler never called!"), an npm bug
-        # triggered by the optional platform binaries; a plain install resolves the same tree.
-        run: npm install --no-audit --no-fund --loglevel=error
+        run: pnpm install --no-frozen-lockfile
 
       - name: Build documents (characters + scene)
         run: |
-          npx tsx build.ts
-          npx tsx scene.ts
+          pnpm exec tsx build.ts
+          pnpm exec tsx scene.ts
 
       - name: Validate scene against the animeStudio schema
-        run: npx toon validate scenes/pdkt.scene.json
+        run: pnpm exec toon validate scenes/pdkt.scene.json
 
       - name: Prepare public audio for Remotion
         run: |
@@ -58,15 +66,18 @@ jobs:
 
       - name: Render contact sheet (stills)
         run: |
-          npx tsx still.ts sheet
-          npx tsx contact-sheet.ts
+          pnpm exec tsx still.ts sheet
+          pnpm exec tsx contact-sheet.ts
 
       - name: Render MP4 (animeStudio Remotion adapter)
-        run: npx remotion render remotion/index.ts Pdkt out/pdkt.mp4 --log=verbose
+        run: pnpm exec remotion render remotion/index.ts Pdkt out/pdkt.mp4
 
       - name: Probe the output
         run: |
-          ffprobe -v error -show_entries format=duration,size,bit_rate -show_entries stream=codec_name,width,height,r_frame_rate,pix_fmt,sample_rate,channels -of default=noprint_wrappers=1 out/pdkt.mp4 | tee out/ffprobe.txt
+          ffprobe -v error \
+            -show_entries format=duration,size,bit_rate \
+            -show_entries stream=codec_name,width,height,r_frame_rate,pix_fmt,sample_rate,channels \
+            -of default=noprint_wrappers=1 out/pdkt.mp4 | tee out/ffprobe.txt
           test -s out/pdkt.mp4
 
       - uses: actions/upload-artifact@v4

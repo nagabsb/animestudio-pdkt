@@ -4,3 +4,4 @@ out/
 *.log
 public/
 .config-unused/
+package-lock.json
