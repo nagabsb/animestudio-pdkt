@@ -39,7 +39,9 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation
 
       - name: Install dependencies
-        run: npm ci
+        # `npm ci` fails on this lockfile in Actions ("Exit handler never called!"), an npm bug
+        # triggered by the optional platform binaries; a plain install resolves the same tree.
+        run: npm install --no-audit --no-fund --loglevel=error
 
       - name: Build documents (characters + scene)
         run: |
